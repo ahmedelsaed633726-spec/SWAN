@@ -1,0 +1,24 @@
+# Build & CMake artifacts
+/build/
+/out/
+CMakeUserPresets.json
+
+# IDE & Editor files
+/.vs/
+/.vscode/
+*.user
+*.suo
+*.vcxproj*
+*.sln
+
+# Secret signing keys (NEVER commit private keys)
+/license_keys/
+
+# Local backups & temporary files
+/_archive/
+*.bak*
+*.tmp
+*.log
+
+# Heavy offline speech binaries & models (keep locally for runtime only)
+/whisper/
